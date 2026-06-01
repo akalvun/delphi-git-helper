@@ -1,4 +1,5 @@
 # Git Helper
+![Git Helper](docs/screenshot.png)
 
 A small **Delphi (VCL)** desktop tool that puts the everyday Git commands
 behind buttons. Instead of typing `git add` / `git commit` / `git push` in a
