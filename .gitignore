@@ -1,0 +1,64 @@
+# ============================================================
+#  .gitignore for Delphi / RAD Studio projects
+# ============================================================
+
+# --- Compiled output ---
+*.exe
+*.dll
+*.bpl
+*.bpi
+*.dcp
+*.so
+*.apk
+*.drc
+*.map
+*.dres
+*.res
+*.rsm
+*.tds
+*.dcu
+*.lib
+*.a
+*.o
+*.ocx
+
+# --- Locally generated / IDE state ---
+*.local
+*.identcache
+*.projdata
+*.tvsconfig
+*.dsk
+*.stat
+
+# --- IDE history folders ---
+__history/
+__recovery/
+
+# --- Build output folders ---
+Win32/
+Win64/
+OSX32/
+OSX64/
+Android/
+Android64/
+iOSDevice/
+iOSDevice64/
+iOSSimulator/
+Linux64/
+[Dd]ebug/
+[Rr]elease/
+bin/
+lib/
+
+# --- Backup files ---
+*.~*
+*.bak
+
+# --- Windows system ---
+Thumbs.db
+desktop.ini
+
+# ============================================================
+#  Source kept in the repo: .pas .dpr .dfm .dproj .groupproj
+#  .fmx  (they are NOT listed above, so Git tracks them).
+# ============================================================
